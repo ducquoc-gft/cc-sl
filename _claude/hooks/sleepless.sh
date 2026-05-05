@@ -7,7 +7,7 @@ LOCK_DIR="$TMPBASE/code_caffeinate"
 SESS_DIR="$LOCK_DIR/sessions" && mkdir -p "$SESS_DIR"
 PID_FILE="$LOCK_DIR/pid" && touch "$SESS_DIR/$PPID"
 
-echo "[DEBUG] $(date +'%F %T') cleanup_stale"
+#echo "[DEBUG] $(date +'%F %T') cleanup_stale"
 for f in "$SESS_DIR"/*; do
     [ -f "$f" ] || continue
     sid=$(basename "$f")
@@ -16,7 +16,7 @@ for f in "$SESS_DIR"/*; do
     fi
 done
 
-echo "[DEBUG] $(date +'%F %T') refresh_sleepless_1h"
+#echo "[DEBUG] $(date +'%F %T') refresh_sleepless_1h"
 if [ -f "$PID_FILE" ]; then
     pid=$(cat "$PID_FILE")
     if ps -p "$pid" -o args= 2>/dev/null | grep -q '^caffeinate'; then
