@@ -2,5 +2,5 @@
 
 Claude Code - sleepless
 
-(inspired by Toni Granados article)
+(inspired by Toni Granados)
 
