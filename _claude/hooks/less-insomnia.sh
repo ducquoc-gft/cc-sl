@@ -9,10 +9,10 @@ PID_FILE="$LOCK_DIR/pid" && touch "$SESS_DIR/$PPID"
 
 [ ! -d "$SESS_DIR" ] && exit 0
 
-echo "[DEBUG] $(date +'%F %T') cleanup_marker"
+#echo "[DEBUG] $(date +'%F %T') cleanup_marker"
 rm -f "$SESS_DIR/$PPID"
 
-echo "[DEBUG] $(date +'%F %T') cleanup_stale"
+#echo "[DEBUG] $(date +'%F %T') cleanup_stale"
 for f in "$SESS_DIR"/*; do
     [ -f "$f" ] || continue
     sid=$(basename "$f")
@@ -21,7 +21,7 @@ for f in "$SESS_DIR"/*; do
     fi
 done
 
-echo "[DEBUG] $(date +'%F %T') cleanup_remaining_0"
+#echo "[DEBUG] $(date +'%F %T') cleanup_remaining_0"
 remaining=$(find "$SESS_DIR" -type f 2>/dev/null | wc -l | tr -d ' ')
 
 if [ "$remaining" -eq 0 ]; then
