@@ -18,3 +18,5 @@ Currently only MacOS is supported.
 + Inspired by count-lines (2f [ClaudeCode skills](https://github.com/ducquoc-gft/twofold) )
 
 + Toni Granados's article.
+
++ [understand-anything](https://github.com/Lum1104/Understand-Anything)
